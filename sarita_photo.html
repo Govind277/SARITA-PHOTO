@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शुभ विवाह — परिवार विवरण | SARITA PHOTO</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts for Royal Hindi & English Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#5c0a1e',
+              dark: '#360410',
+              light: '#7a122b',
+            },
+            gold: {
+              DEFAULT: '#d4af37',
+              light: '#f5e6b3',
+              dark: '#aa8520',
+            },
+            cream: {
+              DEFAULT: '#fdf8f0',
+              dark: '#f5ebd9',
+            }
+          },
+          fontFamily: {
+            hindi: ['"Noto Sans Devanagari"', '"Poppins"', 'sans-serif'],
+            display: ['"Rozha One"', '"Noto Sans Devanagari"', 'serif'],
+            brand: ['"Cinzel"', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      background-color: #fdf8f0;
+      background-image: radial-gradient(#d4af3726 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #2b1810;
+    }
+
+    .royal-card {
+      background: #ffffff;
+      border: 1.5px solid #e6cfa0;
+      box-shadow: 0 12px 32px -12px rgba(54, 4, 16, 0.14);
+      position: relative;
+    }
+
+    .royal-header-bg {
+      background:
+        radial-gradient(circle at 18% 22%, rgba(212, 175, 55, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(212, 175, 55, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 50% 0%, rgba(122, 18, 43, 0.72) 0%, transparent 65%),
+        linear-gradient(145deg, #24070e 0%, #4b0818 48%, #1e060c 100%);
+      border-bottom: 3px solid #d4af37;
+    }
+
+    .film-perforations {
+      background-image: repeating-linear-gradient(
+        to right,
+        rgba(212, 175, 55, 0.35) 0px,
+        rgba(212, 175, 55, 0.35) 8px,
+        transparent 8px,
+        transparent 18px
+      );
+      height: 4px;
+    }
+
+    /* Camera Viewfinder Corner Brackets */
+    .vf-corner {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border-color: rgba(212, 175, 55, 0.75);
+      pointer-events: none;
+    }
+    .vf-tl { top: 12px; left: 12px; border-top-width: 2px; border-left-width: 2px; border-top-left-radius: 4px; }
+    .vf-tr { top: 12px; right: 12px; border-top-width: 2px; border-right-width: 2px; border-top-right-radius: 4px; }
+    .vf-bl { bottom: 12px; left: 12px; border-bottom-width: 2px; border-left-width: 2px; border-bottom-left-radius: 4px; }
+    .vf-br { bottom: 12px; right: 12px; border-bottom-width: 2px; border-right-width: 2px; border-bottom-right-radius: 4px; }
+
+    @keyframes pulseRec {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.88); }
+    }
+    .rec-dot {
+      animation: pulseRec 1.8s infinite ease-in-out;
+    }
+
+    .section-badge {
+      background: linear-gradient(90deg, #360410 0%, #680e24 65%, #4e091a 100%);
+      border-left: 4px solid #d4af37;
+      box-shadow: 0 4px 12px -4px rgba(54, 4, 16, 0.35);
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #5c0a1e !important;
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.35);
+    }
+
+    #toast-box {
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    /* Hide scrollbar on mobile quick-jump bar */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Prevent iOS Safari / Android auto-zoom on input focus & ensure crisp touch targets */
+    input[type="text"],
+    input[type="tel"] {
+      font-size: 16px !important;
+      min-height: 46px;
+    }
+
+    /* Floating Studio Portfolio Pill Animation */
+    @keyframes floatGlow {
+      0%, 100% { box-shadow: 0 8px 24px -4px rgba(54, 4, 16, 0.55), 0 0 0 1px rgba(212, 175, 55, 0.65); }
+      50% { box-shadow: 0 12px 30px -2px rgba(212, 175, 55, 0.45), 0 0 0 2px rgba(212, 175, 55, 0.95); }
+    }
+    .floating-studio-pill {
+      animation: floatGlow 3.2s infinite ease-in-out;
+    }
+
+    .jump-pill-active {
+      background-color: #5c0a1e !important;
+      color: #f5e6b3 !important;
+      border-color: #d4af37 !important;
+    }
+
+    /* A4 Clean Print Optimization */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm 12mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #000000 !important;
+        font-size: 11pt !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      .royal-card {
+        box-shadow: none !important;
+        border: 1px solid #999 !important;
+        margin-bottom: 10px !important;
+        padding: 10px 12px !important;
+        break-inside: avoid;
+      }
+
+      .royal-header-bg {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 2px solid #000 !important;
+        padding: 10px !important;
+      }
+
+      .royal-header-bg * {
+        color: #000000 !important;
+      }
+
+      .vf-corner, .film-perforations {
+        display: none !important;
+      }
+
+      .desktop-rel-grid {
+        display: block !important;
+      }
+
+      .desktop-rel-card {
+        border: none !important;
+        padding: 0 0 8px 0 !important;
+        margin-bottom: 8px !important;
+        background: transparent !important;
+      }
+
+      .section-badge {
+        background: #f2f2f2 !important;
+        color: #000000 !important;
+        border: 1px solid #666 !important;
+        border-left: 4px solid #000 !important;
+        padding: 4px 10px !important;
+      }
+
+      input {
+        border: none !important;
+        border-bottom: 1px solid #444 !important;
+        border-radius: 0 !important;
+        padding: 2px 4px !important;
+        min-height: auto !important;
+        background: transparent !important;
+        font-size: 10.5pt !important;
+        color: #000 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-28 sm:pb-24">
+
+  <!-- Toast / Message Box -->
+  <div id="toast-box" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4">
+    <div class="bg-maroon-dark text-gold-light border border-gold px-5 py-3 rounded-xl shadow-2xl text-sm font-medium flex items-center gap-2">
+      <span id="toast-icon">✨</span>
+      <span id="toast-text">संदेश</span>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal for Reset -->
+  <div id="reset-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/65 p-4 backdrop-blur-xs">
+    <div class="bg-white border-2 border-gold rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-red-100 text-maroon flex items-center justify-center text-2xl">⚠️</div>
+      <h3 id="modal-title" class="text-lg font-bold text-maroon mb-1">क्या आप फ़ॉर्म साफ़ करना चाहते हैं?</h3>
+      <p id="modal-desc" class="text-sm text-gray-600 mb-5">भरे गए सभी नाम मिट जाएंगे। यह क्रिया वापस नहीं ली जा सकती।</p>
+      <div class="flex gap-3 justify-center">
+        <button type="button" id="modal-cancel-btn" onclick="closeResetModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-gray-300 text-gray-700 font-semibold hover:bg-gray-100 transition cursor-pointer">
+          रद्द करें
+        </button>
+        <button type="button" id="modal-confirm-btn" onclick="confirmResetForm()" class="flex-1 py-2.5 px-4 rounded-xl bg-maroon text-white font-semibold hover:bg-maroon-dark transition cursor-pointer">
+          हाँ, रीसेट करें
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Royal Thank-You & Portfolio Modal after Final Submit -->
+  <div id="thankyou-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-xs">
+    <div class="bg-gradient-to-b from-[#2b0610] to-[#1a040a] border-2 border-gold rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl text-center text-white relative overflow-hidden">
+      <div class="vf-corner vf-tl"></div>
+      <div class="vf-corner vf-tr"></div>
+      <div class="vf-corner vf-bl"></div>
+      <div class="vf-corner vf-br"></div>
+
+      <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-green-600/20 border-2 border-green-400 text-green-300 flex items-center justify-center text-2xl shadow-lg">
+        ✓
+      </div>
+      <p class="font-brand text-xs tracking-widest text-gold uppercase mb-1">SARITA PHOTO • BIKANER</p>
+      <h3 id="ty-title" class="font-display text-2xl sm:text-3xl text-gold-light mb-2">
+        धन्यवाद! विवरण तैयार है
+      </h3>
+      <p id="ty-desc" class="text-xs sm:text-sm text-gray-200 leading-relaxed mb-5">
+        आपका पूरा परिवार विवरण WhatsApp पर भेजने के लिए खुल गया है। यदि WhatsApp अपने-आप न खुला हो, तो नीचे दिए गए बटन से पुनः भेजें या हमारा वेडिंग पोर्टफोलियो देखें।
+      </p>
+
+      <div class="space-y-3">
+        <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+          class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-dark text-maroon-dark font-extrabold text-sm sm:text-base shadow-lg hover:brightness-110 transition flex items-center justify-center gap-2">
+          <span>🎬</span>
+          <span id="ty-portfolio-btn">SARITA PHOTO की मुख्य वेबसाइट व वेडिंग फ़िल्में देखें ↗</span>
+        </a>
+
+        <button type="button" onclick="sendToWhatsApp(false)"
+          class="w-full py-2.5 px-4 rounded-xl bg-green-700/85 hover:bg-green-700 text-white border border-green-400/50 font-semibold text-xs sm:text-sm transition cursor-pointer">
+          <span id="ty-resend-btn">📲 WhatsApp पर दोबारा खोलें</span>
+        </button>
+
+        <button type="button" onclick="closeThankYouModal()"
+          class="w-full py-2 px-4 rounded-xl text-gold-light/80 hover:text-white text-xs transition cursor-pointer">
+          <span id="ty-close-btn">फ़ॉर्म पर वापस जाएं</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation / Studio Strip -->
+  <nav class="no-print sticky top-0 z-40 bg-[#1e050c]/95 backdrop-blur-md border-b border-gold/45 shadow-lg">
+    <div class="max-w-[980px] mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+      <!-- Left Studio Badge (Opens Main Website without showing raw URL) -->
+      <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 text-gold hover:text-gold-light transition group">
+        <svg class="w-5 h-5 text-gold group-hover:rotate-45 transition-transform duration-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" />
+          <circle cx="12" cy="12" r="3.5" />
+          <path d="M12 2.5L15.2 9.2M20.2 7.2L14.5 11.2M19.8 17.2L12.6 15.3M11.8 21.5L8.8 14.8M3.8 16.8L9.5 12.8M4.2 6.8L11.4 8.7" />
+        </svg>
+        <span class="font-brand text-xs sm:text-sm font-bold tracking-wider">SARITA PHOTO <span class="hidden sm:inline text-gold-light/75 font-normal">• Est. 1985</span></span>
+      </a>
+
+      <!-- Right Controls: Language Switcher + Quick Portfolio Trigger -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Segmented Hindi / English Switch -->
+        <div class="inline-flex rounded-full bg-black/55 p-0.5 border border-gold/55" role="group" aria-label="Language Switch">
+          <button type="button" id="btn-lang-hi" onclick="setLanguage('hi')"
+            class="px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer bg-gold text-maroon-dark shadow">
+            हिन्दी
+          </button>
+          <button type="button" id="btn-lang-en" onclick="setLanguage('en')"
+            class="px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer text-gold-light hover:text-white">
+            English
+          </button>
+        </div>
+
+        <!-- Clean Studio Portfolio Button -->
+        <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-maroon to-maroon-light hover:brightness-110 text-gold-light border border-gold text-xs font-semibold shadow-sm transition">
+          <span id="nav-portfolio-label">🎬 वेडिंग पोर्टफोलियो ↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sticky Mobile + Web Section Jump Strip -->
+    <div class="border-t border-gold/20 bg-[#280710]/95 overflow-x-auto no-scrollbar">
+      <div class="max-w-[980px] mx-auto px-3 sm:px-6 py-2 flex items-center sm:justify-center gap-2 min-w-max">
+        <a href="#sec-basic" data-jump="sec-basic" id="jump-basic" class="jump-pill jump-pill-active px-3.5 py-1.5 rounded-full bg-black/35 hover:bg-maroon text-gold-light border border-gold/40 text-xs font-bold transition">
+          विवाह विवरण
+        </a>
+        <a href="#sec-groom" data-jump="sec-groom" id="jump-groom" class="jump-pill px-3.5 py-1.5 rounded-full bg-black/35 hover:bg-maroon text-gold-light border border-gold/40 text-xs font-bold transition">
+          1. दूल्हा पक्ष
+        </a>
+        <a href="#sec-nanihal" data-jump="sec-nanihal" id="jump-nanihal" class="jump-pill px-3.5 py-1.5 rounded-full bg-black/35 hover:bg-maroon text-gold-light border border-gold/40 text-xs font-bold transition">
+          2. ननिहाल पक्ष
+        </a>
+        <a href="#sec-bride" data-jump="sec-bride" id="jump-bride" class="jump-pill px-3.5 py-1.5 rounded-full bg-black/35 hover:bg-maroon text-gold-light border border-gold/40 text-xs font-bold transition">
+          3. दुल्हन पक्ष
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Container (Optimized for both Mobile & Wide Desktop Web View) -->
+  <div class="print-container max-w-[980px] mx-auto px-3 sm:px-6 pt-4 sm:pt-6">
+
+    <!-- Branding & Royal Cinema Viewfinder Header -->
+    <header class="royal-header-bg rounded-2xl text-center text-white shadow-2xl mb-5 relative overflow-hidden">
+      <!-- Top Film Perforation Strip -->
+      <div class="film-perforations w-full opacity-75"></div>
+
+      <!-- Camera Viewfinder Focus Brackets -->
+      <div class="vf-corner vf-tl"></div>
+      <div class="vf-corner vf-tr"></div>
+      <div class="vf-corner vf-bl"></div>
+      <div class="vf-corner vf-br"></div>
+
+      <!-- Subtle Bokeh Glow Orbs -->
+      <div class="no-print pointer-events-none absolute -top-10 -left-10 w-36 h-36 rounded-full bg-gold/15 blur-2xl"></div>
+      <div class="no-print pointer-events-none absolute -bottom-12 -right-8 w-44 h-44 rounded-full bg-amber-400/15 blur-2xl"></div>
+
+      <div class="p-5 sm:p-8 relative z-10">
+        <!-- Viewfinder Top HUD Bar -->
+        <div class="no-print flex items-center justify-between text-[10px] sm:text-xs font-mono tracking-widest text-gold-light/85 mb-3 px-2">
+          <span class="inline-flex items-center gap-1.5 bg-black/45 border border-gold/30 px-2.5 py-0.5 rounded-full">
+            <span class="rec-dot w-2 h-2 rounded-full bg-red-500 inline-block"></span>
+            <span>REC • 4K CINEMA</span>
+          </span>
+          <span class="bg-black/45 border border-gold/30 px-2.5 py-0.5 rounded-full">f/1.4 • ISO 100</span>
+        </div>
+
+        <p id="header-mantra" class="text-gold-light text-xs sm:text-sm tracking-widest uppercase mb-1 font-medium">
+          ॥ श्री गणेशाय नमः ॥
+        </p>
+
+        <!-- Clickable Studio Brand with Camera Aperture & Cinema Motif -->
+        <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2.5 sm:gap-3 mt-1 group">
+          <svg class="w-7 h-7 sm:w-9 sm:h-9 text-gold shrink-0 drop-shadow group-hover:rotate-45 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" />
+            <circle cx="12" cy="12" r="3.5" />
+            <path d="M12 2.5L15.2 9.2M20.2 7.2L14.5 11.2M19.8 17.2L12.6 15.3M11.8 21.5L8.8 14.8M3.8 16.8L9.5 12.8M4.2 6.8L11.4 8.7" />
+          </svg>
+          <h1 class="font-brand text-2xl sm:text-4xl font-extrabold tracking-wider text-gold group-hover:text-gold-light transition drop-shadow">
+            SARITA PHOTO
+          </h1>
+          <svg class="w-7 h-7 sm:w-9 sm:h-9 text-gold shrink-0 drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="2.5" y="5.5" width="14" height="13" rx="2.5" />
+            <path d="M16.5 9.5L21.5 6.8V17.2L16.5 14.5V9.5Z" />
+            <circle cx="7.5" cy="12" r="1.6" />
+          </svg>
+        </a>
+
+        <!-- Best Studio Caption Line right below Studio Name -->
+        <p id="studio-caption" class="text-xs sm:text-sm text-gold-light font-medium tracking-wider mt-1 mb-4">
+          शाही यादों की सिनेमैटिक कहानी • बीकानेर
+        </p>
+
+        <!-- Clean Main Form Title ONLY -->
+        <div class="inline-block border-t border-b border-gold/75 bg-black/30 backdrop-blur-xs py-2.5 px-6 sm:px-12 rounded-sm">
+          <h2 id="main-form-title" class="font-display text-2xl sm:text-4xl text-white tracking-wide drop-shadow">
+            शुभ विवाह — परिवार विवरण
+          </h2>
+        </div>
+
+        <!-- [ + ] WEDDING FILM & PHOTOGRAPHY Viewfinder Pill BELOW Main Title -->
+        <div class="no-print mt-3.5">
+          <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-mono tracking-[0.2em] text-gold-light bg-black/45 border border-gold/40 px-4 py-1 rounded-full">
+            <span class="text-gold font-bold">[ + ]</span>
+            <span>WEDDING FILM &amp; PHOTOGRAPHY</span>
+          </span>
+        </div>
+
+        <!-- Status & Reset Controls -->
+        <div class="no-print mt-4 flex flex-wrap items-center justify-center gap-2.5">
+          <span id="save-indicator" class="bg-black/40 text-gold-light px-3 py-1 rounded-full border border-gold/35 text-xs">
+            ऑटो-सेव चालू ✓
+          </span>
+
+          <button type="button" id="top-reset-btn" onclick="openResetModal()"
+            class="bg-black/40 hover:bg-white/15 text-white px-3 py-1 rounded-full border border-white/25 text-xs transition cursor-pointer">
+            ↺ फ़ॉर्म साफ़ करें
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Film Perforation Strip -->
+      <div class="film-perforations w-full opacity-75"></div>
+    </header>
+
+    <!-- Instructions Banner -->
+    <div class="no-print bg-cream-dark border border-gold/60 rounded-xl p-3.5 sm:p-4 mb-6 text-xs sm:text-sm text-maroon-dark flex items-start gap-3">
+      <span class="text-lg leading-none mt-0.5">📝</span>
+      <div id="instruction-text">
+        <strong>निर्देश:</strong> कृपया सभी नाम स्पष्ट रूप से भरें (जैसे: <em>श्री / श्रीमती / स्व.</em> सहित)। आवश्यकता होने पर <strong>"+ और जोड़ें"</strong> बटन दबाकर अतिरिक्त नाम जोड़ें।
+      </div>
+    </div>
+
+    <form id="wedding-family-form" onsubmit="event.preventDefault(); sendToWhatsApp(true);">
+
+      <!-- CARD 0: BASIC DETAILS -->
+      <section id="sec-basic" class="royal-card rounded-2xl p-4 sm:p-6 mb-6 scroll-mt-28">
+        <div class="section-badge text-white px-4 py-2.5 rounded-xl mb-5 flex items-center justify-between">
+          <h3 class="text-base sm:text-lg font-bold tracking-wide flex items-center gap-2">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+            <span id="sec-basic-title">मुख्य विवाह विवरण</span>
+          </h3>
+          <span id="sec-basic-badge" class="text-xs text-gold-light">अनिवार्य *</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label for="groom_name" id="lbl-groom-name" class="block text-sm font-bold text-maroon mb-1.5">
+              वर / दूल्हा का नाम <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="groom_name" name="groom_name" required
+              placeholder="उदा. चि. राहुल शर्मा"
+              class="w-full rounded-xl border border-amber-300 bg-cream/40 px-3.5 py-2.5 transition" />
+          </div>
+
+          <div>
+            <label for="bride_name" id="lbl-bride-name" class="block text-sm font-bold text-maroon mb-1.5">
+              वधू / दुल्हन का नाम <span class="text-red-600">*</span>
+            </label>
+            <input type="text" id="bride_name" name="bride_name" required
+              placeholder="उदा. आयु. प्रिया जोशी"
+              class="w-full rounded-xl border border-amber-300 bg-cream/40 px-3.5 py-2.5 transition" />
+          </div>
+
+          <div>
+            <label for="wedding_date" id="lbl-wedding-date" class="block text-sm font-bold text-maroon mb-1.5">
+              विवाह दिनांक
+            </label>
+            <input type="text" id="wedding_date" name="wedding_date"
+              placeholder="उदा. 25 नवम्बर 2026"
+              class="w-full rounded-xl border border-amber-300 bg-cream/40 px-3.5 py-2.5 transition" />
+          </div>
+
+          <div>
+            <label for="wedding_venue" id="lbl-wedding-venue" class="block text-sm font-bold text-maroon mb-1.5">
+              विवाह स्थान / शहर
+            </label>
+            <input type="text" id="wedding_venue" name="wedding_venue"
+              placeholder="उदा. बीकानेर (राजस्थान)"
+              class="w-full rounded-xl border border-amber-300 bg-cream/40 px-3.5 py-2.5 transition" />
+          </div>
+
+          <div class="md:col-span-2">
+            <label for="client_whatsapp" id="lbl-client-whatsapp" class="block text-sm font-bold text-maroon mb-1.5">
+              संपर्क WhatsApp नंबर
+            </label>
+            <input type="tel" id="client_whatsapp" name="client_whatsapp"
+              placeholder="उदा. 98290XXXXX"
+              class="w-full rounded-xl border border-amber-300 bg-cream/40 px-3.5 py-2.5 transition" />
+          </div>
+        </div>
+      </section>
+
+      <!-- CARD 1: GROOM'S FAMILY -->
+      <section id="sec-groom" class="royal-card rounded-2xl p-4 sm:p-6 mb-6 scroll-mt-28">
+        <div class="section-badge text-white px-4 py-2.5 rounded-xl mb-5 flex items-center justify-between">
+          <h3 class="text-base sm:text-lg font-bold tracking-wide flex items-center gap-2">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/>
+              <line x1="7" y1="2" x2="7" y2="22"/>
+              <line x1="17" y1="2" x2="17" y2="22"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+            </svg>
+            <span id="sec-groom-title">1. दूल्हा पक्ष</span>
+          </h3>
+          <span id="sec-groom-badge" class="text-xs text-gold-light">वर परिवार</span>
+        </div>
+
+        <!-- Groom Parents -->
+        <div class="mb-5 p-3.5 sm:p-4 rounded-xl bg-cream/55 border border-amber-200/80">
+          <h4 id="sub-groom-parents" class="text-sm sm:text-base font-bold text-maroon mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            <span>दूल्हे के माता–पिता</span>
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div>
+              <label for="groom_father" id="lbl-groom-father" class="block text-xs font-semibold text-gray-700 mb-1">1. पिता का नाम</label>
+              <input type="text" id="groom_father" name="groom_father"
+                placeholder="श्री ..."
+                class="w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2.5" />
+            </div>
+            <div>
+              <label for="groom_mother" id="lbl-groom-mother" class="block text-xs font-semibold text-gray-700 mb-1">2. माता का नाम</label>
+              <input type="text" id="groom_mother" name="groom_mother"
+                placeholder="श्रीमती ..."
+                class="w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2.5" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Repeater Categories for Groom (2-col balanced grid on Desktop, 1-col on Mobile) -->
+        <div id="groom-categories-container" class="desktop-rel-grid grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5"></div>
+      </section>
+
+      <!-- CARD 2: GROOM'S NANIHAL -->
+      <section id="sec-nanihal" class="royal-card rounded-2xl p-4 sm:p-6 mb-6 scroll-mt-28">
+        <div class="section-badge text-white px-4 py-2.5 rounded-xl mb-5 flex items-center justify-between">
+          <h3 class="text-base sm:text-lg font-bold tracking-wide flex items-center gap-2">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="23 7 16 12 23 17 23 7"/>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+            </svg>
+            <span id="sec-nanihal-title">2. दूल्हे का ननिहाल पक्ष</span>
+          </h3>
+          <span id="sec-nanihal-badge" class="text-xs text-gold-light">ननिहाल परिवार</span>
+        </div>
+
+        <div id="nanihal-categories-container" class="desktop-rel-grid grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5"></div>
+      </section>
+
+      <!-- CARD 3: BRIDE'S FAMILY -->
+      <section id="sec-bride" class="royal-card rounded-2xl p-4 sm:p-6 mb-6 scroll-mt-28">
+        <div class="section-badge text-white px-4 py-2.5 rounded-xl mb-5 flex items-center justify-between">
+          <h3 class="text-base sm:text-lg font-bold tracking-wide flex items-center gap-2">
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="14.31" y1="8" x2="20.05" y2="17.94"/>
+              <line x1="9.69" y1="8" x2="21.17" y2="8"/>
+              <line x1="7.38" y1="12" x2="13.12" y2="2.06"/>
+              <line x1="9.69" y1="16" x2="3.95" y2="6.06"/>
+              <line x1="14.31" y1="16" x2="2.83" y2="16"/>
+              <line x1="16.62" y1="12" x2="10.88" y2="21.94"/>
+            </svg>
+            <span id="sec-bride-title">3. दुल्हन पक्ष</span>
+          </h3>
+          <span id="sec-bride-badge" class="text-xs text-gold-light">वधू परिवार</span>
+        </div>
+
+        <!-- Bride Parents -->
+        <div class="mb-5 p-3.5 sm:p-4 rounded-xl bg-cream/55 border border-amber-200/80">
+          <h4 id="sub-bride-parents" class="text-sm sm:text-base font-bold text-maroon mb-3 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            <span>दुल्हन के माता–पिता</span>
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div>
+              <label for="bride_father" id="lbl-bride-father" class="block text-xs font-semibold text-gray-700 mb-1">1. पिता का नाम</label>
+              <input type="text" id="bride_father" name="bride_father"
+                placeholder="श्री ..."
+                class="w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2.5" />
+            </div>
+            <div>
+              <label for="bride_mother" id="lbl-bride-mother" class="block text-xs font-semibold text-gray-700 mb-1">2. माता का नाम</label>
+              <input type="text" id="bride_mother" name="bride_mother"
+                placeholder="श्रीमती ..."
+                class="w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2.5" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Repeater Categories for Bride (2-col balanced grid on Desktop, 1-col on Mobile) -->
+        <div id="bride-categories-container" class="desktop-rel-grid grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5"></div>
+      </section>
+
+      <!-- FINAL SUBMIT & ACTION SECTION -->
+      <section class="no-print royal-card rounded-2xl p-5 sm:p-6 bg-gradient-to-b from-white to-cream-dark border-2 border-gold relative overflow-hidden">
+        <div class="flex items-center justify-center gap-2 text-xs font-mono uppercase tracking-widest text-maroon/70 mb-2">
+          <span>🎬</span>
+          <span>SARITA PHOTO • CINEMATIC WEDDING ARCHIVE</span>
+        </div>
+        <h3 id="submit-box-title" class="text-base sm:text-lg font-bold text-maroon text-center mb-5">
+          फ़ॉर्म पूरा भरने के बाद नीचे "Final Submit" दबाएं
+        </h3>
+
+        <!-- Primary Final Submit Button -->
+        <div class="max-w-xl mx-auto mb-4">
+          <button type="submit"
+            class="w-full min-h-[54px] bg-gradient-to-r from-[#1f8b4c] via-[#1b7d44] to-[#156938] hover:brightness-110 active:scale-[0.99] text-white py-3.5 px-6 rounded-2xl shadow-xl shadow-green-900/25 border-2 border-gold/90 flex flex-col items-center justify-center transition cursor-pointer">
+            <span class="flex items-center gap-2.5 text-lg sm:text-xl font-extrabold tracking-wide">
+              <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span id="final-submit-label">Final Submit</span>
+              <span class="text-gold-light text-base">📷</span>
+            </span>
+            <span id="final-submit-sub" class="text-[11px] sm:text-xs font-medium text-green-100 mt-0.5">
+              सीधे SARITA PHOTO के WhatsApp पर भेजें
+            </span>
+          </button>
+        </div>
+
+        <!-- Secondary Utility Buttons -->
+        <div class="max-w-xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button type="button" onclick="copyFormattedText()"
+            class="min-h-[46px] bg-maroon hover:bg-maroon-dark active:scale-[0.99] text-gold-light border border-gold font-semibold py-2.5 px-4 rounded-xl shadow flex items-center justify-center gap-2 text-sm transition cursor-pointer">
+            <span>📋</span>
+            <span id="btn-copy-label">टेक्स्ट कॉपी करें</span>
+          </button>
+
+          <button type="button" onclick="window.print()"
+            class="min-h-[46px] bg-white hover:bg-amber-50 active:scale-[0.99] text-maroon border border-maroon/40 font-semibold py-2.5 px-4 rounded-xl shadow-xs flex items-center justify-center gap-2 text-sm transition cursor-pointer">
+            <span>🖨️</span>
+            <span id="btn-print-label">A4 प्रिंट / PDF</span>
+          </button>
+        </div>
+      </section>
+
+    </form>
+
+    <!-- Clean Studio Footer (No Raw URL) -->
+    <footer class="mt-8 text-center text-xs text-gray-600 space-y-1.5">
+      <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 font-brand font-bold text-maroon hover:text-gold-dark text-sm tracking-wide transition">
+        <span>SARITA PHOTO • Est. 1985 • Bikaner</span>
+        <span class="no-print text-xs">↗</span>
+      </a>
+      <p class="text-gray-500">WhatsApp: +91 9314711514</p>
+    </footer>
+  </div>
+
+  <!-- Floating Royal Studio Portfolio Button (Bottom-Right Corner, Zero Raw URL) -->
+  <a href="https://govind277.github.io/SARITA-PHOTO/" target="_blank" rel="noopener noreferrer"
+    aria-label="Open SARITA PHOTO Portfolio"
+    class="no-print floating-studio-pill fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex items-center gap-2 px-4 py-2.5 sm:px-5 sm:py-3 rounded-full bg-gradient-to-r from-[#2b0610] via-[#5c0a1e] to-[#360410] hover:brightness-110 active:scale-95 text-gold-light border border-gold text-xs sm:text-sm font-bold tracking-wide transition">
+    <span class="text-base leading-none">🎬</span>
+    <span id="floating-portfolio-label">SARITA PHOTO • पोर्टफोलियो ↗</span>
+  </a>
+
+  <!-- Hidden textarea for safe clipboard fallback -->
+  <textarea id="clipboard-helper" class="sr-only" aria-hidden="true"></textarea>
+
+  <script>
+    const STORAGE_KEY = 'sarita_photo_wedding_form_v4';
+    const STUDIO_WHATSAPP = '919314711514';
+    let currentLang = 'hi';
+
+    // Bilingual Dictionary (Hindi & English)
+    const I18N = {
+      hi: {
+        pageTitle: 'शुभ विवाह — परिवार विवरण | SARITA PHOTO',
+        navPortfolio: '🎬 वेडिंग पोर्टफोलियो ↗',
+        floatingPortfolio: 'SARITA PHOTO • पोर्टफोलियो ↗',
+        mantra: '॥ श्री गणेशाय नमः ॥',
+        studioCaption: 'शाही यादों की सिनेमैटिक कहानी • बीकानेर',
+        mainTitle: 'शुभ विवाह — परिवार विवरण',
+        autoSave: 'ऑटो-सेव चालू ✓',
+        topReset: '↺ फ़ॉर्म साफ़ करें',
+        jumpBasic: 'विवाह विवरण',
+        jumpGroom: '1. दूल्हा पक्ष',
+        jumpNanihal: '2. ननिहाल पक्ष',
+        jumpBride: '3. दुल्हन पक्ष',
+        instructionHTML: '<strong>निर्देश:</strong> कृपया सभी नाम स्पष्ट रूप से भरें (जैसे: <em>श्री / श्रीमती / स्व.</em> सहित)। आवश्यकता होने पर <strong>"+ और जोड़ें"</strong> बटन दबाकर अतिरिक्त नाम जोड़ें।',
+        secBasicTitle: 'मुख्य विवाह विवरण',
+        secBasicBadge: 'अनिवार्य *',
+        lblGroomName: 'वर / दूल्हा का नाम <span class="text-red-600">*</span>',
+        phGroomName: 'उदा. चि. राहुल शर्मा',
+        lblBrideName: 'वधू / दुल्हन का नाम <span class="text-red-600">*</span>',
+        phBrideName: 'उदा. आयु. प्रिया जोशी',
+        lblWeddingDate: 'विवाह दिनांक',
+        phWeddingDate: 'उदा. 25 नवम्बर 2026',
+        lblWeddingVenue: 'विवाह स्थान / शहर',
+        phWeddingVenue: 'उदा. बीकानेर (राजस्थान)',
+        lblClientWhatsapp: 'संपर्क WhatsApp नंबर',
+        phClientWhatsapp: 'उदा. 98290XXXXX',
+        secGroomTitle: '1. दूल्हा पक्ष',
+        secGroomBadge: 'वर परिवार',
+        subGroomParents: 'दूल्हे के माता–पिता',
+        lblFather: '1. पिता का नाम',
+        phFather: 'श्री ...',
+        lblMother: '2. माता का नाम',
+        phMother: 'श्रीमती ...',
+        secNanihalTitle: '2. दूल्हे का ननिहाल पक्ष',
+        secNanihalBadge: 'ननिहाल परिवार',
+        secBrideTitle: '3. दुल्हन पक्ष',
+        secBrideBadge: 'वधू परिवार',
+        subBrideParents: 'दुल्हन के माता–पिता',
+        addMore: '+ और जोड़ें',
+        submitBoxTitle: 'फ़ॉर्म पूरा भरने के बाद नीचे "Final Submit" दबाएं',
+        finalSubmitBtn: 'Final Submit',
+        finalSubmitSub: 'सीधे SARITA PHOTO के WhatsApp पर भेजें',
+        copyBtn: 'टेक्स्ट कॉपी करें',
+        printBtn: 'A4 प्रिंट / PDF',
+        modalTitle: 'क्या आप फ़ॉर्म साफ़ करना चाहते हैं?',
+        modalDesc: 'भरे गए सभी नाम मिट जाएंगे। यह क्रिया वापस नहीं ली जा सकती।',
+        modalCancel: 'रद्द करें',
+        modalConfirm: 'हाँ, साफ़ करें',
+        tyTitle: 'धन्यवाद! विवरण तैयार है',
+        tyDesc: 'आपका पूरा परिवार विवरण WhatsApp पर भेजने के लिए खुल गया है। नीचे दिए गए बटन से आप SARITA PHOTO की वेडिंग फ़िल्में व पोर्टफोलियो भी देख सकते हैं।',
+        tyPortfolioBtn: '🎬 SARITA PHOTO वेडिंग पोर्टफोलियो देखें ↗',
+        tyResendBtn: '📲 WhatsApp पर दोबारा खोलें',
+        tyCloseBtn: 'फ़ॉर्म पर वापस जाएं',
+        toastValidation: 'कृपया दूल्हा और दुल्हन दोनों के नाम अवश्य भरें!',
+        toastWhatsApp: 'WhatsApp पर भेजा जा रहा है...',
+        toastCopied: 'पूरा परिवार विवरण कॉपी हो गया है!',
+        toastCopyErr: 'कॉपी करने में समस्या आई, पुनः प्रयास करें।',
+        toastCleared: 'फ़ॉर्म साफ़ कर दिया गया है',
+        toastLang: 'भाषा: हिन्दी चुनी गई'
+      },
+      en: {
+        pageTitle: 'Shubh Vivah — Family Details | SARITA PHOTO',
+        navPortfolio: '🎬 Wedding Portfolio ↗',
+        floatingPortfolio: 'SARITA PHOTO • Portfolio ↗',
+        mantra: '॥ SHRI GANESHAYA NAMAH ॥',
+        studioCaption: 'Crafting Timeless Wedding Stories • Bikaner',
+        mainTitle: 'Shubh Vivah — Family Details',
+        autoSave: 'Auto-Save Active ✓',
+        topReset: '↺ Clear Form',
+        jumpBasic: 'Wedding Details',
+        jumpGroom: '1. Groom\'s Family',
+        jumpNanihal: '2. Nanihal Side',
+        jumpBride: '3. Bride\'s Family',
+        instructionHTML: '<strong>Note:</strong> Please enter all names clearly (with titles like <em>Shri / Smt. / Late</em>). Click <strong>"+ Add More"</strong> if you need extra rows.',
+        secBasicTitle: 'Basic Wedding Details',
+        secBasicBadge: 'Required *',
+        lblGroomName: 'Groom\'s Name <span class="text-red-600">*</span>',
+        phGroomName: 'e.g. Chiranjeevi Rahul Sharma',
+        lblBrideName: 'Bride\'s Name <span class="text-red-600">*</span>',
+        phBrideName: 'e.g. Ayushmati Priya Joshi',
+        lblWeddingDate: 'Wedding Date',
+        phWeddingDate: 'e.g. 25 November 2026',
+        lblWeddingVenue: 'Wedding Venue / City',
+        phWeddingVenue: 'e.g. Bikaner (Rajasthan)',
+        lblClientWhatsapp: 'Contact WhatsApp Number',
+        phClientWhatsapp: 'e.g. 98290XXXXX',
+        secGroomTitle: '1. Groom\'s Family',
+        secGroomBadge: 'Groom Side',
+        subGroomParents: 'Groom\'s Parents',
+        lblFather: '1. Father\'s Name',
+        phFather: 'Shri ...',
+        lblMother: '2. Mother\'s Name',
+        phMother: 'Smt. ...',
+        secNanihalTitle: '2. Groom\'s Maternal Family (Nanihal)',
+        secNanihalBadge: 'Nanihal Side',
+        secBrideTitle: '3. Bride\'s Family',
+        secBrideBadge: 'Bride Side',
+        subBrideParents: 'Bride\'s Parents',
+        addMore: '+ Add More',
+        submitBoxTitle: 'Press "Final Submit" below once all names are filled',
+        finalSubmitBtn: 'Final Submit',
+        finalSubmitSub: 'Send directly to SARITA PHOTO on WhatsApp',
+        copyBtn: 'Copy Formatted Text',
+        printBtn: 'Print A4 / PDF',
+        modalTitle: 'Clear all form entries?',
+        modalDesc: 'All typed names will be erased. This action cannot be undone.',
+        modalCancel: 'Cancel',
+        modalConfirm: 'Yes, Clear Form',
+        tyTitle: 'Thank You! Details Ready',
+        tyDesc: 'Your formatted family list has opened for WhatsApp. You can also explore SARITA PHOTO\'s wedding films & portfolio below.',
+        tyPortfolioBtn: '🎬 Explore SARITA PHOTO Wedding Portfolio ↗',
+        tyResendBtn: '📲 Open WhatsApp Again',
+        tyCloseBtn: 'Back to Form',
+        toastValidation: 'Please enter both Groom\'s and Bride\'s names!',
+        toastWhatsApp: 'Opening WhatsApp to send...',
+        toastCopied: 'Formatted family details copied!',
+        toastCopyErr: 'Could not copy text, please try again.',
+        toastCleared: 'Form has been cleared',
+        toastLang: 'Language switched to English'
+      }
+    };
+
+    // Bilingual Category Definitions
+    const CATEGORY_GROUPS = {
+      groom: [
+        {
+          id: 'groom_dada',
+          title: { hi: 'दूल्हे के दादा–दादी', en: 'Groom\'s Dada–Dadi (Grandparents)' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'groom_baba',
+          title: { hi: 'दूल्हे के बाबा–बड़िया जी', en: 'Groom\'s Baba–Badiya Ji' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'groom_chacha',
+          title: { hi: 'दूल्हे के चाचा–चाची', en: 'Groom\'s Chacha–Chachi' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'groom_bua',
+          title: { hi: 'दूल्हे के बुआ–फूफा', en: 'Groom\'s Bua–Fufa' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'groom_siblings',
+          title: { hi: 'दूल्हे के भाई–बहन / अन्य परिवारजन', en: 'Groom\'s Siblings & Family Members' },
+          placeholder: { hi: 'नाम लिखें...', en: 'Enter name...' },
+          fullSpanDesktop: true
+        }
+      ],
+      nanihal: [
+        {
+          id: 'nanihal_nana',
+          title: { hi: 'दूल्हे के नाना–नानी', en: 'Groom\'s Nana–Nani' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'nanihal_mama',
+          title: { hi: 'दूल्हे के मामा–मामी', en: 'Groom\'s Mama–Mami' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'nanihal_mausa',
+          title: { hi: 'दूल्हे के मौसा–मौसी / ननिहालजन एवं निवास स्थान', en: 'Groom\'s Mausa–Mausi / Nanihal Relatives & Place' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ... (स्थान)', en: 'Shri ... & Smt. ... (City/Village)' },
+          fullSpanDesktop: true
+        }
+      ],
+      bride: [
+        {
+          id: 'bride_dada',
+          title: { hi: 'दुल्हन के दादा–दादी', en: 'Bride\'s Dada–Dadi (Grandparents)' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'bride_baba',
+          title: { hi: 'दुल्हन के बाबा–बड़िया जी', en: 'Bride\'s Baba–Badiya Ji' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'bride_chacha',
+          title: { hi: 'दुल्हन के चाचा–चाची', en: 'Bride\'s Chacha–Chachi' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'bride_bua',
+          title: { hi: 'दुल्हन के बुआ–फूफा', en: 'Bride\'s Bua–Fufa' },
+          placeholder: { hi: 'श्री ... एवं श्रीमती ...', en: 'Shri ... & Smt. ...' }
+        },
+        {
+          id: 'bride_siblings',
+          title: { hi: 'दुल्हन के भाई–बहन / अन्य परिवारजन', en: 'Bride\'s Siblings & Family Members' },
+          placeholder: { hi: 'नाम लिखें...', en: 'Enter name...' },
+          fullSpanDesktop: true
+        }
+      ]
+    };
+
+    // Toast notification
+    let toastTimeout;
+    function showToast(message, icon = '✨') {
+      const box = document.getElementById('toast-box');
+      document.getElementById('toast-text').textContent = message;
+      document.getElementById('toast-icon').textContent = icon;
+
+      box.classList.remove('opacity-0', 'translate-y-4');
+      box.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.remove('opacity-100', 'translate-y-0');
+        box.classList.add('opacity-0', 'translate-y-4');
+      }, 3000);
+    }
+
+    // Create a single numbered input row
+    function createRowElement(catId, index, placeholder, value = '') {
+      const row = document.createElement('div');
+      row.className = 'flex items-center gap-2.5 repeater-row';
+
+      const numBadge = document.createElement('span');
+      numBadge.className = 'row-num w-7 h-7 shrink-0 rounded-lg bg-maroon/10 text-maroon font-bold text-xs sm:text-sm flex items-center justify-center border border-maroon/20';
+      numBadge.textContent = `${index}.`;
+
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.dataset.cat = catId;
+      input.placeholder = placeholder;
+      input.value = value;
+      input.className = 'w-full rounded-xl border border-amber-300 bg-white px-3.5 py-2 transition';
+      input.addEventListener('input', saveFormData);
+
+      // Desktop fast typing: Enter advances to next row or adds a new row
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const list = document.getElementById(`list-${catId}`);
+          const allInputs = Array.from(list.querySelectorAll('input'));
+          const pos = allInputs.indexOf(input);
+          if (pos > -1 && pos < allInputs.length - 1) {
+            allInputs[pos + 1].focus();
+          } else {
+            addCategoryRow(catId);
+            saveFormData();
+            const updatedInputs = list.querySelectorAll('input');
+            updatedInputs[updatedInputs.length - 1].focus();
+          }
+        }
+      });
+
+      row.appendChild(numBadge);
+      row.appendChild(input);
+
+      if (index > 3) {
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'no-print w-9 h-9 shrink-0 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 font-bold text-sm flex items-center justify-center border border-red-200 transition cursor-pointer';
+        removeBtn.textContent = '✕';
+        removeBtn.onclick = () => {
+          row.remove();
+          renumberCategoryRows(catId);
+          saveFormData();
+        };
+        row.appendChild(removeBtn);
+      }
+
+      return row;
+    }
+
+    function renumberCategoryRows(catId) {
+      const list = document.getElementById(`list-${catId}`);
+      if (!list) return;
+      list.querySelectorAll('.row-num').forEach((badge, idx) => {
+        badge.textContent = `${idx + 1}.`;
+      });
+    }
+
+    function addCategoryRow(catId, value = '') {
+      const list = document.getElementById(`list-${catId}`);
+      if (!list) return;
+      const catDef = Object.values(CATEGORY_GROUPS).flat().find(c => c.id === catId);
+      const placeholder = catDef ? catDef.placeholder[currentLang] : '';
+      const nextIndex = list.querySelectorAll('.repeater-row').length + 1;
+      list.appendChild(createRowElement(catId, nextIndex, placeholder, value));
+    }
+
+    // Render all category blocks in active language
+    function renderAllCategories(savedLists = {}) {
+    // Render all category blocks in active language (2-column sub-cards on Desktop, stacked on Mobile)
+    function renderAllCategories(savedLists = {}) {
+      const t = I18N[currentLang];
+
+      Object.entries(CATEGORY_GROUPS).forEach(([groupKey, categories]) => {
+        const container = document.getElementById(`${groupKey}-categories-container`);
+        container.innerHTML = '';
+
+        categories.forEach((cat) => {
+          const block = document.createElement('div');
+          block.className = `desktop-rel-card p-3.5 sm:p-4 rounded-xl bg-cream/45 border border-amber-200/80 ${cat.fullSpanDesktop ? 'lg:col-span-2' : ''}`;
+
+          const header = document.createElement('div');
+          header.className = 'flex items-center justify-between gap-2 mb-3';
+
+          const title = document.createElement('h4');
+          title.className = 'text-sm sm:text-base font-bold text-maroon flex items-center gap-2';
+          title.innerHTML = `<span class="w-2 h-2 rounded-full bg-gold shrink-0"></span><span>${cat.title[currentLang]}</span>`;
+
+          const addBtn = document.createElement('button');
+          addBtn.type = 'button';
+          addBtn.className = 'no-print shrink-0 text-xs font-semibold text-maroon bg-amber-100/90 hover:bg-amber-200 border border-amber-300 px-3 py-1.5 rounded-lg transition cursor-pointer';
+          addBtn.textContent = t.addMore;
+          addBtn.onclick = () => {
+            addCategoryRow(cat.id);
+            saveFormData();
+          };
+
+          header.appendChild(title);
+          header.appendChild(addBtn);
+
+          const list = document.createElement('div');
+          list.id = `list-${cat.id}`;
+          list.className = 'space-y-2.5';
+
+          const existingValues = savedLists[cat.id];
+          const rowCount = existingValues && existingValues.length > 3 ? existingValues.length : 3;
+
+          for (let i = 0; i < rowCount; i++) {
+            const val = existingValues && existingValues[i] ? existingValues[i] : '';
+            list.appendChild(createRowElement(cat.id, i + 1, cat.placeholder[currentLang], val));
+          }
+
+          block.appendChild(header);
+          block.appendChild(list);
+          container.appendChild(block);
+        });
+      });
+    }
+
+    function collectCurrentLists() {
+      const lists = {};
+      Object.values(CATEGORY_GROUPS).flat().forEach(cat => {
+        const inputs = document.querySelectorAll(`#list-${cat.id} input`);
+        lists[cat.id] = Array.from(inputs).map(inp => inp.value);
+      });
+      return lists;
+    }
+
+    // Apply Hindi or English UI labels without losing user values
+    function applyLanguageUI(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const t = I18N[lang];
+
+      document.title = t.pageTitle;
+      document.getElementById('nav-portfolio-label').textContent = t.navPortfolio;
+      document.getElementById('floating-portfolio-label').textContent = t.floatingPortfolio;
+      document.getElementById('header-mantra').textContent = t.mantra;
+      document.getElementById('studio-caption').textContent = t.studioCaption;
+      document.getElementById('main-form-title').textContent = t.mainTitle;
+      document.getElementById('save-indicator').textContent = t.autoSave;
+      document.getElementById('top-reset-btn').textContent = t.topReset;
+
+      document.getElementById('jump-basic').textContent = t.jumpBasic;
+      document.getElementById('jump-groom').textContent = t.jumpGroom;
+      document.getElementById('jump-nanihal').textContent = t.jumpNanihal;
+      document.getElementById('jump-bride').textContent = t.jumpBride;
+
+      document.getElementById('instruction-text').innerHTML = t.instructionHTML;
+
+      document.getElementById('sec-basic-title').textContent = t.secBasicTitle;
+      document.getElementById('sec-basic-badge').textContent = t.secBasicBadge;
+      document.getElementById('lbl-groom-name').innerHTML = t.lblGroomName;
+      document.getElementById('groom_name').placeholder = t.phGroomName;
+      document.getElementById('lbl-bride-name').innerHTML = t.lblBrideName;
+      document.getElementById('bride_name').placeholder = t.phBrideName;
+      document.getElementById('lbl-wedding-date').textContent = t.lblWeddingDate;
+      document.getElementById('wedding_date').placeholder = t.phWeddingDate;
+      document.getElementById('lbl-wedding-venue').textContent = t.lblWeddingVenue;
+      document.getElementById('wedding_venue').placeholder = t.phWeddingVenue;
+      document.getElementById('lbl-client-whatsapp').textContent = t.lblClientWhatsapp;
+      document.getElementById('client_whatsapp').placeholder = t.phClientWhatsapp;
+
+      document.getElementById('sec-groom-title').textContent = t.secGroomTitle;
+      document.getElementById('sec-groom-badge').textContent = t.secGroomBadge;
+      document.getElementById('sub-groom-parents').querySelector('span:last-child').textContent = t.subGroomParents;
+      document.getElementById('lbl-groom-father').textContent = t.lblFather;
+      document.getElementById('groom_father').placeholder = t.phFather;
+      document.getElementById('lbl-groom-mother').textContent = t.lblMother;
+      document.getElementById('groom_mother').placeholder = t.phMother;
+
+      document.getElementById('sec-nanihal-title').textContent = t.secNanihalTitle;
+      document.getElementById('sec-nanihal-badge').textContent = t.secNanihalBadge;
+
+      document.getElementById('sec-bride-title').textContent = t.secBrideTitle;
+      document.getElementById('sec-bride-badge').textContent = t.secBrideBadge;
+      document.getElementById('sub-bride-parents').querySelector('span:last-child').textContent = t.subBrideParents;
+      document.getElementById('lbl-bride-father').textContent = t.lblFather;
+      document.getElementById('bride_father').placeholder = t.phFather;
+      document.getElementById('lbl-bride-mother').textContent = t.lblMother;
+      document.getElementById('bride_mother').placeholder = t.phMother;
+
+      document.getElementById('submit-box-title').textContent = t.submitBoxTitle;
+      document.getElementById('final-submit-label').textContent = t.finalSubmitBtn;
+      document.getElementById('final-submit-sub').textContent = t.finalSubmitSub;
+      document.getElementById('btn-copy-label').textContent = t.copyBtn;
+      document.getElementById('btn-print-label').textContent = t.printBtn;
+
+      document.getElementById('modal-title').textContent = t.modalTitle;
+      document.getElementById('modal-desc').textContent = t.modalDesc;
+      document.getElementById('modal-cancel-btn').textContent = t.modalCancel;
+      document.getElementById('modal-confirm-btn').textContent = t.modalConfirm;
+
+      document.getElementById('ty-title').textContent = t.tyTitle;
+      document.getElementById('ty-desc').textContent = t.tyDesc;
+      document.getElementById('ty-portfolio-btn').textContent = t.tyPortfolioBtn;
+      document.getElementById('ty-resend-btn').textContent = t.tyResendBtn;
+      document.getElementById('ty-close-btn').textContent = t.tyCloseBtn;
+
+      // Update Toggle Pill Styling
+      const btnHi = document.getElementById('btn-lang-hi');
+      const btnEn = document.getElementById('btn-lang-en');
+      if (lang === 'hi') {
+        btnHi.className = 'px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer bg-gold text-maroon-dark shadow';
+        btnEn.className = 'px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer text-gold-light hover:text-white';
+      } else {
+        btnEn.className = 'px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer bg-gold text-maroon-dark shadow';
+        btnHi.className = 'px-3 py-1.5 rounded-full text-xs font-bold transition cursor-pointer text-gold-light hover:text-white';
+      }
+    }
+
+    // Highlight active section pill on scroll
+    function setupScrollSpy() {
+      const sectionIds = ['sec-basic', 'sec-groom', 'sec-nanihal', 'sec-bride'];
+      const pills = document.querySelectorAll('.jump-pill');
+
+      const updateActivePill = () => {
+        let currentId = sectionIds[0];
+        const offset = 150;
+        for (const id of sectionIds) {
+          const el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top <= offset) {
+            currentId = id;
+          }
+        }
+        pills.forEach(pill => {
+          if (pill.dataset.jump === currentId) {
+            pill.classList.add('jump-pill-active');
+          } else {
+            pill.classList.remove('jump-pill-active');
+          }
+        });
+      };
+
+      window.addEventListener('scroll', updateActivePill, { passive: true });
+      updateActivePill();
+    }
+
+    function setLanguage(lang) {
+      if (lang === currentLang) return;
+      const existingLists = collectCurrentLists();
+      applyLanguageUI(lang);
+      renderAllCategories(existingLists);
+      saveFormData();
+      showToast(I18N[lang].toastLang, '🌐');
+    }
+
+    // Save state in localStorage
+    function saveFormData() {
+      try {
+        const data = {
+          lang: currentLang,
+          groom_name: document.getElementById('groom_name').value,
+          bride_name: document.getElementById('bride_name').value,
+          wedding_date: document.getElementById('wedding_date').value,
+          wedding_venue: document.getElementById('wedding_venue').value,
+          client_whatsapp: document.getElementById('client_whatsapp').value,
+          groom_father: document.getElementById('groom_father').value,
+          groom_mother: document.getElementById('groom_mother').value,
+          bride_father: document.getElementById('bride_father').value,
+          bride_mother: document.getElementById('bride_mother').value,
+          lists: collectCurrentLists()
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {
+        console.warn('Save skipped:', e);
+      }
+    }
+
+    function loadFormData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          applyLanguageUI('hi');
+          renderAllCategories();
+          return;
+        }
+        const data = JSON.parse(raw);
+        const savedLang = data.lang === 'en' ? 'en' : 'hi';
+        applyLanguageUI(savedLang);
+
+        ['groom_name', 'bride_name', 'wedding_date', 'wedding_venue', 'client_whatsapp', 'groom_father', 'groom_mother', 'bride_father', 'bride_mother'].forEach(id => {
+          if (data[id]) document.getElementById(id).value = data[id];
+        });
+
+        renderAllCategories(data.lists || {});
+      } catch (e) {
+        applyLanguageUI('hi');
+        renderAllCategories();
+      }
+    }
+
+    function getCategoryLines(catId) {
+      const inputs = document.querySelectorAll(`#list-${catId} input`);
+      return Array.from(inputs)
+        .map(inp => inp.value.trim())
+        .filter(val => val.length > 0)
+        .map((val, idx) => `   ${idx + 1}. ${val}`);
+    }
+
+    // Build WhatsApp message in selected language (Hindi or English)
+    function buildFormattedMessage() {
+      const isEn = currentLang === 'en';
+      const groomName = document.getElementById('groom_name').value.trim();
+      const brideName = document.getElementById('bride_name').value.trim();
+      const weddingDate = document.getElementById('wedding_date').value.trim();
+      const weddingVenue = document.getElementById('wedding_venue').value.trim();
+      const clientWhatsapp = document.getElementById('client_whatsapp').value.trim();
+
+      const lines = [];
+      lines.push(isEn ? '॥ SHRI GANESHAYA NAMAH ॥' : '॥ श्री गणेशाय नमः ॥');
+      lines.push('🎬 *SARITA PHOTO (Bikaner)*');
+      lines.push(isEn ? '*Shubh Vivah — Family Details*' : '*शुभ विवाह — परिवार विवरण*');
+      lines.push('━━━━━━━━━━━━━━━━━━━━');
+
+      lines.push(isEn ? '*Basic Wedding Details*' : '*मुख्य विवाह विवरण*');
+      lines.push(isEn ? `• *Groom:* ${groomName || '—'}` : `• *वर / दूल्हा:* ${groomName || '—'}`);
+      lines.push(isEn ? `• *Bride:* ${brideName || '—'}` : `• *वधू / दुल्हन:* ${brideName || '—'}`);
+      if (weddingDate) lines.push(isEn ? `• *Wedding Date:* ${weddingDate}` : `• *विवाह दिनांक:* ${weddingDate}`);
+      if (weddingVenue) lines.push(isEn ? `• *Venue / City:* ${weddingVenue}` : `• *विवाह स्थान / शहर:* ${weddingVenue}`);
+      if (clientWhatsapp) lines.push(isEn ? `• *Contact WhatsApp:* ${clientWhatsapp}` : `• *संपर्क WhatsApp:* ${clientWhatsapp}`);
+      lines.push('');
+
+      // 1. Groom's Family
+      const groomLines = [];
+      const gFather = document.getElementById('groom_father').value.trim();
+      const gMother = document.getElementById('groom_mother').value.trim();
+      if (gFather || gMother) {
+        groomLines.push(isEn ? '*Groom\'s Parents:*' : '*दूल्हे के माता–पिता:*');
+        if (gFather) groomLines.push(isEn ? `   1. Father: ${gFather}` : `   1. पिता: ${gFather}`);
+        if (gMother) groomLines.push(isEn ? `   2. Mother: ${gMother}` : `   2. माता: ${gMother}`);
+      }
+
+      CATEGORY_GROUPS.groom.forEach(cat => {
+        const vals = getCategoryLines(cat.id);
+        if (vals.length > 0) {
+          groomLines.push(`*${cat.title[currentLang]}:*`);
+          groomLines.push(...vals);
+        }
+      });
+
+      if (groomLines.length > 0) {
+        lines.push('━━━━━━━━━━━━━━━━━━━━');
+        lines.push(isEn ? '*1. Groom\'s Family*' : '*1. दूल्हा पक्ष*');
+        lines.push(...groomLines);
+        lines.push('');
+      }
+
+      // 2. Groom's Nanihal
+      const nanihalLines = [];
+      CATEGORY_GROUPS.nanihal.forEach(cat => {
+        const vals = getCategoryLines(cat.id);
+        if (vals.length > 0) {
+          nanihalLines.push(`*${cat.title[currentLang]}:*`);
+          nanihalLines.push(...vals);
+        }
+      });
+
+      if (nanihalLines.length > 0) {
+        lines.push('━━━━━━━━━━━━━━━━━━━━');
+        lines.push(isEn ? '*2. Groom\'s Maternal Family (Nanihal)*' : '*2. दूल्हे का ननिहाल पक्ष*');
+        lines.push(...nanihalLines);
+        lines.push('');
+      }
+
+      // 3. Bride's Family
+      const brideLines = [];
+      const bFather = document.getElementById('bride_father').value.trim();
+      const bMother = document.getElementById('bride_mother').value.trim();
+      if (bFather || bMother) {
+        brideLines.push(isEn ? '*Bride\'s Parents:*' : '*दुल्हन के माता–पिता:*');
+        if (bFather) brideLines.push(isEn ? `   1. Father: ${bFather}` : `   1. पिता: ${bFather}`);
+        if (bMother) brideLines.push(isEn ? `   2. Mother: ${bMother}` : `   2. माता: ${bMother}`);
+      }
+
+      CATEGORY_GROUPS.bride.forEach(cat => {
+        const vals = getCategoryLines(cat.id);
+        if (vals.length > 0) {
+          brideLines.push(`*${cat.title[currentLang]}:*`);
+          brideLines.push(...vals);
+        }
+      });
+
+      if (brideLines.length > 0) {
+        lines.push('━━━━━━━━━━━━━━━━━━━━');
+        lines.push(isEn ? '*3. Bride\'s Family*' : '*3. दुल्हन पक्ष*');
+        lines.push(...brideLines);
+        lines.push('');
+      }
+
+      lines.push('━━━━━━━━━━━━━━━━━━━━');
+      lines.push('— SARITA PHOTO (Bikaner)');
+
+      return lines.join('\n');
+    }
+
+    // Final Submit -> Direct WhatsApp to +91 9314711514 + Thank You Modal
+    function sendToWhatsApp(showModal = true) {
+      const t = I18N[currentLang];
+      const groomName = document.getElementById('groom_name').value.trim();
+      const brideName = document.getElementById('bride_name').value.trim();
+
+      if (!groomName || !brideName) {
+        showToast(t.toastValidation, '⚠️');
+        if (!groomName) document.getElementById('groom_name').focus();
+        else document.getElementById('bride_name').focus();
+        return;
+      }
+
+      const message = buildFormattedMessage();
+      const waUrl = `https://wa.me/${STUDIO_WHATSAPP}?text=${encodeURIComponent(message)}`;
+
+      showToast(t.toastWhatsApp, '📲');
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      if (showModal) {
+        const tyModal = document.getElementById('thankyou-modal');
+        tyModal.classList.remove('hidden');
+        tyModal.classList.add('flex');
+      }
+    }
+
+    function closeThankYouModal() {
+      const tyModal = document.getElementById('thankyou-modal');
+      tyModal.classList.add('hidden');
+      tyModal.classList.remove('flex');
+    }
+
+    // Copy formatted text
+    function copyFormattedText() {
+      const t = I18N[currentLang];
+      const message = buildFormattedMessage();
+      const helper = document.getElementById('clipboard-helper');
+      helper.value = message;
+      helper.classList.remove('sr-only');
+      helper.select();
+      helper.setSelectionRange(0, 99999);
+
+      try {
+        document.execCommand('copy');
+        showToast(t.toastCopied, '📋');
+      } catch (err) {
+        showToast(t.toastCopyErr, '⚠️');
+      }
+      helper.classList.add('sr-only');
+    }
+
+    // Reset modal controls
+    function openResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const modal = document.getElementById('reset-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmResetForm() {
+      localStorage.removeItem(STORAGE_KEY);
+      document.getElementById('wedding-family-form').reset();
+      renderAllCategories();
+      closeResetModal();
+      showToast(I18N[currentLang].toastCleared, '↺');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadFormData();
+      setupScrollSpy();
+      ['groom_name', 'bride_name', 'wedding_date', 'wedding_venue', 'client_whatsapp', 'groom_father', 'groom_mother', 'bride_father', 'bride_mother'].forEach(id => {
+        document.getElementById(id).addEventListener('input', saveFormData);
+      });
+    });
+  </script>
+</body>
+</html>
